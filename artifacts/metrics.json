@@ -1,0 +1,43 @@
+{
+  "model_version": "1.0.0",
+  "trained_at": "2026-12-30T05:42:58.964947+00:00",
+  "dataset": "C:\\Users\\Ishu Anand Malviya\\OneDrive\\Documents\\Hybrid Model\\ML\\phishguard-api\\data\\sample_messages.csv",
+  "samples": {
+    "total": 100,
+    "train": 75,
+    "test": 25
+  },
+  "positive_rate": 0.5,
+  "selected_model": "logistic_regression",
+  "cv_comparison": {
+    "logistic_regression": {
+      "cv_pr_auc_mean": 0.9964,
+      "cv_pr_auc_std": 0.0071
+    },
+    "calibrated_linear_svc": {
+      "cv_pr_auc_mean": 0.9964,
+      "cv_pr_auc_std": 0.0071
+    }
+  },
+  "threshold": 0.595,
+  "target_min_precision": 0.9,
+  "test_metrics_at_default_0_5": {
+    "precision": 0.9091,
+    "recall": 0.8333,
+    "f1": 0.8696
+  },
+  "test_metrics": {
+    "pr_auc": 0.9627,
+    "roc_auc": 0.9551,
+    "precision": 1.0,
+    "recall": 0.8333,
+    "f1": 0.9091,
+    "false_positive_rate": 0.0
+  },
+  "confusion_matrix": {
+    "tn": 13,
+    "fp": 0,
+    "fn": 2,
+    "tp": 10
+  }
+}
